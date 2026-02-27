@@ -1,0 +1,15 @@
+wandb/*
+wandb 
+slurms/*
+slurms
+outputs/*
+outputs
+*.sh
+__pycache__
+*.out
+lightning_logs
+*.png
+csv/
+checkpoints/
+scaling_laws/
+.cometml-runs/

@@ -1,0 +1,18 @@
+defaults:
+  - force_field_module: mc_egnn
+  - data: omol
+  - trainer: default
+
+checkpoint_path: 
+exp_name: uma
+seed: 1
+model_name: transformer
+
+wandb: 
+  use_wandb: False
+  wandb_project: scaling-laws
+  group: neutral-set-34M
+
+comet:
+  use_comet: False
+  group: debug
